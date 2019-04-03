@@ -14,6 +14,7 @@ An online-based warranties-free `CurrencyConverter` implementation based on [cur
 
 ```java
 CurrencyConverter converter = new SimpleCurrencyConverter("your free api key"); // for premium key use: new SimpleCurrencyConverter(true, "your premium api key")
+
 float yen = 150000f;
 float usd = converter.convert(yen, Currency.JPY, Currency.USD);
 // that's it!
