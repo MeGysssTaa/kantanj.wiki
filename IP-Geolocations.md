@@ -16,6 +16,13 @@ kantanj's IP API is based on the free keyless [ip-api.com](http://ip-api.com) se
 IPAPI.setThreadBlockTime(15, TimeUnit.SECONDS);
 ```
 
+You can also disable thread blocking (rate limit respecting) at all **(not recommended)**:
+
+```java
+// Not recommended!
+IPAPI.setBlockOnLimitExcess(false);
+```
+
 
 ## Caching
 
