@@ -6,3 +6,7 @@
 
 kantanj has no particular specification and may be suitable for different kinds of tasks.
 Here is what you can do with kantanj:
+
+* [cryptography](https://github.com/MeGysssTaa/kantanj/wiki/Cryptography)
+
+* [currency conversion](https://github.com/MeGysssTaa/kantanj/wiki/Currency-Conversion)
