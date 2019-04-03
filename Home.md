@@ -10,3 +10,5 @@ Here is what you can do with kantanj:
 * [cryptography](https://github.com/MeGysssTaa/kantanj/wiki/Cryptography)
 
 * [currency conversion](https://github.com/MeGysssTaa/kantanj/wiki/Currency-Conversion)
+
+* [IP/geolocation information](https://github.com/MeGysssTaa/kantanj/wiki/IP-Geolocations)
