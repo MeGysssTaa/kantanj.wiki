@@ -5,13 +5,13 @@ It may sometimes be needed to save and/or read a GZIP file, and sometimes even a
 
 Whenever saving a file with kantanj's `FileUtils`, you have to provide `OverwriteMode` which defines the behavior kantanj will follow if it finds out the specified file already exists. The supported modes are:
 
-`THROW_STATE_EXCEPTION` — Throw an `IllegalStateException`, specifying the existing file's absolute path.
+**`THROW_STATE_EXCEPTION`** — Throw an `IllegalStateException`, specifying the existing file's absolute path.
 
-`DO_NOT_WRITE` — Do nothing, and do not save the requested data. Pretend like the write method was never called.
+**`DO_NOT_WRITE`** — Do nothing, and do not save the requested data. Pretend like the write method was never called.
 
-`OVERWRITE` — Delete the already existing file and proceed with new data.
+**`OVERWRITE`** — Delete the already existing file and proceed with new data.
 
-`BACKUP` — Move the already existing file to `"{orig_name}.{cur_time_millis}~"`, where `{orig_name}` denotes file's absolute path and `{cur_time_millis}` denotes, well, current time millis, with a trailing tilde `~` symbol.
+**`BACKUP`** — Move the already existing file to `"{orig_name}.{cur_time_millis}~"`, where `{orig_name}` denotes file's absolute path and `{cur_time_millis}` denotes, well, current time millis, with a trailing tilde `~` symbol.
 
 
 ## Writing/reading a GZIP-compressed file
