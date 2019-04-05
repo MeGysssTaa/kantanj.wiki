@@ -14,3 +14,5 @@ Here is what you can do with kantanj:
 * [IP/geolocation information](https://github.com/MeGysssTaa/kantanj/wiki/IP-Geolocations)
 
 * [time-based counting](https://github.com/MeGysssTaa/kantanj/wiki/Time-based-Counting)
+
+* [simplified work with environment variables](https://github.com/MeGysssTaa/kantanj/wiki/Environment-Variables)
