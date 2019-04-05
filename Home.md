@@ -16,3 +16,5 @@ Here is what you can do with kantanj:
 * [time-based counting](https://github.com/MeGysssTaa/kantanj/wiki/Time-based-Counting)
 
 * [simplified work with environment variables](https://github.com/MeGysssTaa/kantanj/wiki/Environment-Variables)
+
+* [simplified work with files](https://github.com/MeGysssTaa/kantanj/wiki/File-Utils)
