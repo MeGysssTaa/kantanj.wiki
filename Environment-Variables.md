@@ -1,6 +1,13 @@
 kantanj provides a really handy class [Env](https://github.com/MeGysssTaa/kantanj/blob/master/src/main/java/me/darksidecode/kantanj/system/Env.java) in package `me.darksidecode.kantanj.system` that allows you to read optional and/or required environment variables with ease.
 
 
+## Under the hood
+
+All envs are `String`s by default, and methods like `getVarLong`, for example, work by converting them using Java's String parse utils (e.g. `Long#parseLong`). A `NumberFormatException` is thrown whenever kantanj is unable to parse an environment variable into a specified desired value type. Such exceptions should be treated as invalid input.
+
+> **NOTE:** `Boolean` values are parsed in an untraditional way. The value is first lowercased, and then compared to either `1`/`yes`/`true` or `0`/`no`/`false`, which result in `true` and `false` values respectively. All other values (e.g. `dsfsdfj`) will be regarded as input errors, and a `NumberFormatException` will be thrown.
+
+
 ## Optional envs
 
 *Variables that have a set default/fallback value, and that are not required to be present at runtime.*
@@ -13,10 +20,6 @@ The basic concept is: `Optional<TYPE> getVarTYPE(String key)`. For example:
 String host = Env.getVarString("CHAT_APP_HOST").orElse(() -> "localhost");
 int port = Env.getVarInteger("CHAT_APP_PORT").orElse(() -> 8085);
 ```
-
-> **NOTE:** `Boolean` values are parsed in an untraditional way. The value is first lowercased, and then compared to either `1`/`yes`/`true` or `0`/`no`/`false`, which result in `true` and `false` values respectively. All other values (e.g. `dsfsdfj`) will be regarded as input errors, and a `NumberFormatException` will be thrown.
-
-All envs are `String`s by default, and methods like `getVarLong`, for example, work by converting them using Java's String parse utils (e.g. `Long#parseLong`). A `NumberFormatException` is thrown whenever kantanj is unable to parse an environment variable into a specified desired value type. Such exceptions should be treated as invalid input.
 
 
 ## Required envs
