@@ -41,7 +41,7 @@ String plainText = new String(plain, StandardCharsets.UTF_8); // "Hello, world!"
 
 ## AES-256
 
-> **IMPORTANT NOTE**: you have to install Java Cryptography Extension (JCE) in order to take advantage of **AES-256** encryption. For Java 8, you can [download it here](https://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html). For other versions — just Google a little bit.
+> **IMPORTANT NOTE**: you have to install Java Cryptography Extension (JCE) in order to take advantage of **AES-256** encryption for Java 8 — you can [download it here](https://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html). **This is not needed for newer versions of Java.**
 
 Much more attention was paid to AES-256 encryption, which is the most secure encryption standard at the moment. In order to encrypt a given byte array (`byte[] plain`) with **AES-256**, knowing the key (non-empty character array, **must be secret**) (`char[] key`) and salt (exactly 8 bytes, **does not have to be secret, may be reused**) (`byte[] salt`), use the following code (requires JCE, see the above note for details):
 
