@@ -8,7 +8,7 @@ kantanj's IP API is based on the free keyless [ip-api.com](http://ip-api.com) se
 
 ## Rate limits
 
-[ip-api.com](http://ip-api.com) is a free, and moreover a **keyless** service. However, it has also got requests per minute restriction, which is pretty reasonable. **kantanj respects that rate limit and automatically blocks the current thread for a set period of time** in order to prevent your (the requestor's) IP from being banned. By default, kantanj will block the thread for **30 seconds** if it counts over **145 requests in the last minute**. However, you can change this behavior as follows:
+[ip-api.com](http://ip-api.com) is a free, and moreover a **keyless** service. However, it has also got requests per minute restriction, which is pretty reasonable. **kantanj respects that rate limit and automatically blocks the current thread for a set period of time** in order to prevent your (the requestor's) IP from being banned. By default, kantanj will block the thread for **30 seconds** if it counts over **45 requests in the last minute**. However, you can change this behavior as follows:
 
 
 ```java
